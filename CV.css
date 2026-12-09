@@ -1,0 +1,303 @@
+*{
+    box-sizing: border-box;
+} 
+ 
+header, footer{
+    background-color: #0b1020;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 100px;
+}
+
+h1{
+    margin-bottom: 0px;
+}
+
+h2{
+    display: flex;
+    justify-content: center;
+    color: #0b1020;
+    background-color: #8b5cf6;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    padding-top: 10px;
+}
+
+p, li{
+    font-size: larger;
+}
+
+a:hover{
+    color: #38d9e6;
+}
+
+section, article{
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(255, 248, 220, 0.897);
+    gap: 50px;
+    color: black;
+}
+
+.PDP{
+    width: 150px;
+    height: 200px;
+    box-sizing: border-box;
+    border-radius: 250px;
+}
+
+.En-tete{
+    display: flex;
+    flex-direction: column;
+}
+
+.Premiers{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 10px;
+}
+
+.Deuxiemes{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+    margin: 10px;
+}
+
+.Description{
+    display: flex;
+    justify-content: center;
+}
+
+.date{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+.Renseignement{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.Sous-groupe{  
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+
+}
+
+.icone{
+    width: 40px;
+    height: 40px;
+}
+
+.Projet{
+    display: flex;
+    flex-direction: column;
+}
+
+.Horizontale{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+}
+
+.Groupe{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.Miniprojet{
+    width: 300px;
+    height: 300px;
+    margin-left: 100px;
+}
+
+.theme-btn{
+    width: 100px;
+    height: 50px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    background-color: #0b1020;
+    color: #f4f6ff;
+}
+
+
+:root{
+    --bg: black;
+    --text: #f4f6ff;
+}
+
+.light-mode{
+    --bg: #f4f6ff;
+    --text: black;
+}
+
+section, article{
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.4s ease;
+}
+
+.ph{
+    width: 50px;
+    height: 50px;
+}
+
+@media (max-width: 768px) {
+    *{
+    box-sizing: border-box;
+} 
+ 
+header, footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 8px;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+}
+
+h2{
+    display: flex;
+    justify-content: center;
+    color: #0b1020;
+    background-color: #8b5cf6;
+}
+
+a{
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+}
+
+p, li{
+    font-size: large;
+}
+
+a:hover{
+    color: #38d9e6;
+}
+
+section, article{
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(255, 248, 220, 0.897);
+    gap: 50px;
+    padding: 8px;
+    color: black;
+}
+
+.PDP{
+    width: 150px;
+    height: 200px;
+    border-radius: 250px;
+}
+
+.En-tete{
+    display: flex;
+    flex-direction: column;
+}
+
+.Premiers, .Deuxiemes{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.Description{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.date{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.Renseignement{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.Sous-groupe{  
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+
+}
+
+.icone{
+    width: 40px;
+    height: 40px;
+}
+
+.Projet{
+    display: flex;
+    flex-direction: column;
+}
+
+.Horizontale{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.Groupe{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 15px;
+}
+
+.Miniprojet{
+    width: 100px;
+    height: 100px;
+}
+
+.theme-btn{
+    width: 100px;
+    height: 50px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    background-color: #0b1020;
+    color: #f4f6ff;
+}
+
+
+:root{
+    --bg: #0b1020;
+    --text: #f4f6ff;
+}
+
+.light-mode{
+    --bg: #f4f6ff;
+    --text: #0b1020;
+}
+
+section, article{
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.4s ease;
+}
+
+
+.ph{
+    width: 50px;
+    height: 50px;
+}
+
+   
+}
